@@ -6,7 +6,7 @@ Player
 -> Dealer
 (Dealer is a player)
 Player
-# of cards
+number of cards
 value of hand
 chips
 wager

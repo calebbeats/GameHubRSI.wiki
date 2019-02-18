@@ -3,14 +3,14 @@ Game Engine
 Validation Engine
 
 Player
--> Dealer
-(Dealer is a player)
-Player
-number of cards
-value of hand
-chips
-wager
-position
+* -> Dealer
+* (Dealer is a player)
+* Player
+* number of cards
+* value of hand
+* chips
+* wager
+* position
 
 Terminal events are events which end a player's turn.
 
